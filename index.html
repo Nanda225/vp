@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicGuide India - Your Interactive Election Assistant</title>
+    <meta name="description" content="Learn about the Indian election process, voter registration, and polling day steps with our interactive assistant.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="accent">Civic</span>Guide <span class="flag-icon">🇮🇳</span>
+            </div>
+            <nav>
+                <button id="theme-toggle" class="icon-btn">🌓</button>
+            </nav>
+        </header>
+
+        <main>
+            <section id="hero">
+                <div class="hero-content">
+                    <div class="assistant-bubble">
+                        <div class="assistant-avatar" id="avatar">
+                            <!-- SVG Assistant Icon -->
+                            <svg viewBox="0 0 100 100" class="avatar-svg">
+                                <circle cx="50" cy="50" r="45" fill="var(--glass-bg)" stroke="var(--accent)" stroke-width="2"/>
+                                <circle cx="35" cy="40" r="5" fill="var(--accent)"/>
+                                <circle cx="65" cy="40" r="5" fill="var(--accent)"/>
+                                <path d="M35 65 Q50 75 65 65" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="speech-bubble">
+                            <h1>Namaste! I'm your Civic Assistant.</h1>
+                            <p id="assistant-text">Welcome to your guide for the Indian Democratic Process. Ready to learn how your vote shapes the nation?</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="timeline-section">
+                <div class="timeline-container">
+                    <div class="timeline-track"></div>
+                    <div class="timeline-steps" id="timeline-steps">
+                        <!-- Steps injected by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <section id="content-display" class="glass-card">
+                <div id="step-details" class="fade-in">
+                    <!-- Dynamic content -->
+                    <div class="placeholder-content">
+                        <h3>Select a step above to begin your journey.</h3>
+                        <p>We'll walk through registration, verification, and the voting process together.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 CivicGuide India. Educating for a stronger democracy.</p>
+            <div class="footer-links">
+                <a href="https://eci.gov.in" target="_blank">ECI Official</a>
+                <a href="https://voters.eci.gov.in" target="_blank">Voter Portal</a>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
